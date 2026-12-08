@@ -1,0 +1,8 @@
+{
+  "name": "codexmeter-band",
+  "version": "0.4.3",
+  "private": true,
+  "scripts": {"build": "aiot build", "release": "aiot release"},
+  "devDependencies": {"aiot-toolkit": "2.0.5"},
+  "browserslist": ["chrome 65"]
+}

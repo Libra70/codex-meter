@@ -1,0 +1,16 @@
+Generated with the built-in imagegen tool; preview only.
+Reference: research/exit-button-ready.png (previous UI geometry and colors).
+Design targets: progress strokes approximately +15%; text approximately +10%; narrow screen-edge inset; remove home-page exit control; keep detail-page content.
+Values and reset dates in the image are fictional examples, not current account data.
+
+Use case: product-mockup / ui-mockup.
+Create one polished photorealistic close-up product mockup of a Xiaomi Smart Band 11 NFC style fitness band showing the revised personal Codex quota display. Use the attached screenshot as the layout and color reference, not as a photograph to reproduce.
+Orientation: the physical pill-shaped band and its display are rotated 90 degrees to LANDSCAPE, with all UI text upright and horizontally readable. Long horizontal capsule screen, about 2.45:1 aspect ratio, slim black case and black silicone strap extending left and right. Nearly straight-on studio photograph, softly lit light warm-gray background, close crop so the screen is large and legible. A single device only.
+Keep the original minimal design: pure black OLED screen, one cyan upper half-capsule quota track and one warm amber lower half-capsule quota track, closely following the display outline. Each path is independent with a small gap at the left and right middle; neither path crosses the other. Upper cyan fill 72%, remainder dark teal. Lower amber fill 43%, remainder dark amber. Move the paths slightly outward, with only a narrow 3–4 pixel safe black inset from the usable screen edge, while preserving the curved capsule contour. Make the strokes about 15% thicker than the reference, still elegant and clean, round ends.
+Two aligned horizontal text rows in the middle, about 10% larger than the reference:
+Top row: large bold cyan "72%" on the left half, then smaller pale-white "11/06 18:30" just to its right.
+Bottom row: large bold amber "43%" directly below, then smaller pale-white "11/10 00:00" just to its right.
+The percentages and dates must fit comfortably within the curves with clear spacing. Preserve both next-reset date/time values. The dates should also be slightly larger than the reference.
+REMOVE the top Chinese exit button completely. REMOVE "SIM DEMO", all diagnostic labels, icons, clock symbols, app logos, headings and additional controls. Do not show "5h", "week", "周额度", "五小时". The two colors distinguish the quotas. No second screen or detail page.
+Tiny unobtrusive caption OUTSIDE the device at the bottom of the image: "界面效果示意 · 非实时数据".
+Materials: convincing black glass and soft silicone, subtle reflections only at the case edges, no reflections obscuring UI. Refined, realistic scale and narrow screen bezels.

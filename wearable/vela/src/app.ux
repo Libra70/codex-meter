@@ -1,0 +1,6 @@
+<script>
+import app from '@system.app';
+import brightness from '@system.brightness';
+function releaseScreen() { try { brightness.setKeepScreenOn({keepScreenOn:false,fail:function(){}}); } catch (_) {} }
+export default { onCreate() {}, onDestroy() { releaseScreen(); }, onError() { releaseScreen();try { app.terminate(); } catch (_) {} } };
+</script>

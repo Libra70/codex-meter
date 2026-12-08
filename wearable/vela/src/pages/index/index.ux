@@ -1,0 +1,197 @@
+<template>
+  <stack class="screen" style="height: {{screenHeight}}px;">
+    <!-- display-slots:start -->
+    <image src="{{nodes[0].src}}" style="object-fit: contain; left: {{nodes[0].x}}px; top: {{nodes[0].y}}px; width: {{nodes[0].w}}px; height: {{nodes[0].h}}px;"></image>
+    <image src="{{nodes[1].src}}" style="object-fit: contain; left: {{nodes[1].x}}px; top: {{nodes[1].y}}px; width: {{nodes[1].w}}px; height: {{nodes[1].h}}px;"></image>
+    <image src="{{nodes[2].src}}" style="object-fit: contain; left: {{nodes[2].x}}px; top: {{nodes[2].y}}px; width: {{nodes[2].w}}px; height: {{nodes[2].h}}px;"></image>
+    <image src="{{nodes[3].src}}" style="object-fit: contain; left: {{nodes[3].x}}px; top: {{nodes[3].y}}px; width: {{nodes[3].w}}px; height: {{nodes[3].h}}px;"></image>
+    <image src="{{nodes[4].src}}" style="object-fit: contain; left: {{nodes[4].x}}px; top: {{nodes[4].y}}px; width: {{nodes[4].w}}px; height: {{nodes[4].h}}px;"></image>
+    <image src="{{nodes[5].src}}" style="object-fit: contain; left: {{nodes[5].x}}px; top: {{nodes[5].y}}px; width: {{nodes[5].w}}px; height: {{nodes[5].h}}px;"></image>
+    <image src="{{nodes[6].src}}" style="object-fit: contain; left: {{nodes[6].x}}px; top: {{nodes[6].y}}px; width: {{nodes[6].w}}px; height: {{nodes[6].h}}px;"></image>
+    <image src="{{nodes[7].src}}" style="object-fit: contain; left: {{nodes[7].x}}px; top: {{nodes[7].y}}px; width: {{nodes[7].w}}px; height: {{nodes[7].h}}px;"></image>
+    <image src="{{nodes[8].src}}" style="object-fit: contain; left: {{nodes[8].x}}px; top: {{nodes[8].y}}px; width: {{nodes[8].w}}px; height: {{nodes[8].h}}px;"></image>
+    <image src="{{nodes[9].src}}" style="object-fit: contain; left: {{nodes[9].x}}px; top: {{nodes[9].y}}px; width: {{nodes[9].w}}px; height: {{nodes[9].h}}px;"></image>
+    <image src="{{nodes[10].src}}" style="object-fit: contain; left: {{nodes[10].x}}px; top: {{nodes[10].y}}px; width: {{nodes[10].w}}px; height: {{nodes[10].h}}px;"></image>
+    <image src="{{nodes[11].src}}" style="object-fit: contain; left: {{nodes[11].x}}px; top: {{nodes[11].y}}px; width: {{nodes[11].w}}px; height: {{nodes[11].h}}px;"></image>
+    <image src="{{nodes[12].src}}" style="object-fit: contain; left: {{nodes[12].x}}px; top: {{nodes[12].y}}px; width: {{nodes[12].w}}px; height: {{nodes[12].h}}px;"></image>
+    <image src="{{nodes[13].src}}" style="object-fit: contain; left: {{nodes[13].x}}px; top: {{nodes[13].y}}px; width: {{nodes[13].w}}px; height: {{nodes[13].h}}px;"></image>
+    <image src="{{nodes[14].src}}" style="object-fit: contain; left: {{nodes[14].x}}px; top: {{nodes[14].y}}px; width: {{nodes[14].w}}px; height: {{nodes[14].h}}px;"></image>
+    <image src="{{nodes[15].src}}" style="object-fit: contain; left: {{nodes[15].x}}px; top: {{nodes[15].y}}px; width: {{nodes[15].w}}px; height: {{nodes[15].h}}px;"></image>
+    <image src="{{nodes[16].src}}" style="object-fit: contain; left: {{nodes[16].x}}px; top: {{nodes[16].y}}px; width: {{nodes[16].w}}px; height: {{nodes[16].h}}px;"></image>
+    <image src="{{nodes[17].src}}" style="object-fit: contain; left: {{nodes[17].x}}px; top: {{nodes[17].y}}px; width: {{nodes[17].w}}px; height: {{nodes[17].h}}px;"></image>
+    <image src="{{nodes[18].src}}" style="object-fit: contain; left: {{nodes[18].x}}px; top: {{nodes[18].y}}px; width: {{nodes[18].w}}px; height: {{nodes[18].h}}px;"></image>
+    <image src="{{nodes[19].src}}" style="object-fit: contain; left: {{nodes[19].x}}px; top: {{nodes[19].y}}px; width: {{nodes[19].w}}px; height: {{nodes[19].h}}px;"></image>
+    <image src="{{nodes[20].src}}" style="object-fit: contain; left: {{nodes[20].x}}px; top: {{nodes[20].y}}px; width: {{nodes[20].w}}px; height: {{nodes[20].h}}px;"></image>
+    <image src="{{nodes[21].src}}" style="object-fit: contain; left: {{nodes[21].x}}px; top: {{nodes[21].y}}px; width: {{nodes[21].w}}px; height: {{nodes[21].h}}px;"></image>
+    <image src="{{nodes[22].src}}" style="object-fit: contain; left: {{nodes[22].x}}px; top: {{nodes[22].y}}px; width: {{nodes[22].w}}px; height: {{nodes[22].h}}px;"></image>
+    <image src="{{nodes[23].src}}" style="object-fit: contain; left: {{nodes[23].x}}px; top: {{nodes[23].y}}px; width: {{nodes[23].w}}px; height: {{nodes[23].h}}px;"></image>
+    <image src="{{nodes[24].src}}" style="object-fit: contain; left: {{nodes[24].x}}px; top: {{nodes[24].y}}px; width: {{nodes[24].w}}px; height: {{nodes[24].h}}px;"></image>
+    <image src="{{nodes[25].src}}" style="object-fit: contain; left: {{nodes[25].x}}px; top: {{nodes[25].y}}px; width: {{nodes[25].w}}px; height: {{nodes[25].h}}px;"></image>
+    <image src="{{nodes[26].src}}" style="object-fit: contain; left: {{nodes[26].x}}px; top: {{nodes[26].y}}px; width: {{nodes[26].w}}px; height: {{nodes[26].h}}px;"></image>
+    <image src="{{nodes[27].src}}" style="object-fit: contain; left: {{nodes[27].x}}px; top: {{nodes[27].y}}px; width: {{nodes[27].w}}px; height: {{nodes[27].h}}px;"></image>
+    <image src="{{nodes[28].src}}" style="object-fit: contain; left: {{nodes[28].x}}px; top: {{nodes[28].y}}px; width: {{nodes[28].w}}px; height: {{nodes[28].h}}px;"></image>
+    <image src="{{nodes[29].src}}" style="object-fit: contain; left: {{nodes[29].x}}px; top: {{nodes[29].y}}px; width: {{nodes[29].w}}px; height: {{nodes[29].h}}px;"></image>
+    <image src="{{nodes[30].src}}" style="object-fit: contain; left: {{nodes[30].x}}px; top: {{nodes[30].y}}px; width: {{nodes[30].w}}px; height: {{nodes[30].h}}px;"></image>
+    <image src="{{nodes[31].src}}" style="object-fit: contain; left: {{nodes[31].x}}px; top: {{nodes[31].y}}px; width: {{nodes[31].w}}px; height: {{nodes[31].h}}px;"></image>
+    <image src="{{nodes[32].src}}" style="object-fit: contain; left: {{nodes[32].x}}px; top: {{nodes[32].y}}px; width: {{nodes[32].w}}px; height: {{nodes[32].h}}px;"></image>
+    <image src="{{nodes[33].src}}" style="object-fit: contain; left: {{nodes[33].x}}px; top: {{nodes[33].y}}px; width: {{nodes[33].w}}px; height: {{nodes[33].h}}px;"></image>
+    <image src="{{nodes[34].src}}" style="object-fit: contain; left: {{nodes[34].x}}px; top: {{nodes[34].y}}px; width: {{nodes[34].w}}px; height: {{nodes[34].h}}px;"></image>
+    <image src="{{nodes[35].src}}" style="object-fit: contain; left: {{nodes[35].x}}px; top: {{nodes[35].y}}px; width: {{nodes[35].w}}px; height: {{nodes[35].h}}px;"></image>
+    <image src="{{nodes[36].src}}" style="object-fit: contain; left: {{nodes[36].x}}px; top: {{nodes[36].y}}px; width: {{nodes[36].w}}px; height: {{nodes[36].h}}px;"></image>
+    <image src="{{nodes[37].src}}" style="object-fit: contain; left: {{nodes[37].x}}px; top: {{nodes[37].y}}px; width: {{nodes[37].w}}px; height: {{nodes[37].h}}px;"></image>
+    <image src="{{nodes[38].src}}" style="object-fit: contain; left: {{nodes[38].x}}px; top: {{nodes[38].y}}px; width: {{nodes[38].w}}px; height: {{nodes[38].h}}px;"></image>
+    <image src="{{nodes[39].src}}" style="object-fit: contain; left: {{nodes[39].x}}px; top: {{nodes[39].y}}px; width: {{nodes[39].w}}px; height: {{nodes[39].h}}px;"></image>
+    <image src="{{nodes[40].src}}" style="object-fit: contain; left: {{nodes[40].x}}px; top: {{nodes[40].y}}px; width: {{nodes[40].w}}px; height: {{nodes[40].h}}px;"></image>
+    <image src="{{nodes[41].src}}" style="object-fit: contain; left: {{nodes[41].x}}px; top: {{nodes[41].y}}px; width: {{nodes[41].w}}px; height: {{nodes[41].h}}px;"></image>
+    <image src="{{nodes[42].src}}" style="object-fit: contain; left: {{nodes[42].x}}px; top: {{nodes[42].y}}px; width: {{nodes[42].w}}px; height: {{nodes[42].h}}px;"></image>
+    <image src="{{nodes[43].src}}" style="object-fit: contain; left: {{nodes[43].x}}px; top: {{nodes[43].y}}px; width: {{nodes[43].w}}px; height: {{nodes[43].h}}px;"></image>
+    <image src="{{nodes[44].src}}" style="object-fit: contain; left: {{nodes[44].x}}px; top: {{nodes[44].y}}px; width: {{nodes[44].w}}px; height: {{nodes[44].h}}px;"></image>
+    <image src="{{nodes[45].src}}" style="object-fit: contain; left: {{nodes[45].x}}px; top: {{nodes[45].y}}px; width: {{nodes[45].w}}px; height: {{nodes[45].h}}px;"></image>
+    <image src="{{nodes[46].src}}" style="object-fit: contain; left: {{nodes[46].x}}px; top: {{nodes[46].y}}px; width: {{nodes[46].w}}px; height: {{nodes[46].h}}px;"></image>
+    <image src="{{nodes[47].src}}" style="object-fit: contain; left: {{nodes[47].x}}px; top: {{nodes[47].y}}px; width: {{nodes[47].w}}px; height: {{nodes[47].h}}px;"></image>
+    <image src="{{nodes[48].src}}" style="object-fit: contain; left: {{nodes[48].x}}px; top: {{nodes[48].y}}px; width: {{nodes[48].w}}px; height: {{nodes[48].h}}px;"></image>
+    <image src="{{nodes[49].src}}" style="object-fit: contain; left: {{nodes[49].x}}px; top: {{nodes[49].y}}px; width: {{nodes[49].w}}px; height: {{nodes[49].h}}px;"></image>
+    <image src="{{nodes[50].src}}" style="object-fit: contain; left: {{nodes[50].x}}px; top: {{nodes[50].y}}px; width: {{nodes[50].w}}px; height: {{nodes[50].h}}px;"></image>
+    <image src="{{nodes[51].src}}" style="object-fit: contain; left: {{nodes[51].x}}px; top: {{nodes[51].y}}px; width: {{nodes[51].w}}px; height: {{nodes[51].h}}px;"></image>
+    <image src="{{nodes[52].src}}" style="object-fit: contain; left: {{nodes[52].x}}px; top: {{nodes[52].y}}px; width: {{nodes[52].w}}px; height: {{nodes[52].h}}px;"></image>
+    <image src="{{nodes[53].src}}" style="object-fit: contain; left: {{nodes[53].x}}px; top: {{nodes[53].y}}px; width: {{nodes[53].w}}px; height: {{nodes[53].h}}px;"></image>
+    <image src="{{nodes[54].src}}" style="object-fit: contain; left: {{nodes[54].x}}px; top: {{nodes[54].y}}px; width: {{nodes[54].w}}px; height: {{nodes[54].h}}px;"></image>
+    <image src="{{nodes[55].src}}" style="object-fit: contain; left: {{nodes[55].x}}px; top: {{nodes[55].y}}px; width: {{nodes[55].w}}px; height: {{nodes[55].h}}px;"></image>
+    <image src="{{nodes[56].src}}" style="object-fit: contain; left: {{nodes[56].x}}px; top: {{nodes[56].y}}px; width: {{nodes[56].w}}px; height: {{nodes[56].h}}px;"></image>
+    <image src="{{nodes[57].src}}" style="object-fit: contain; left: {{nodes[57].x}}px; top: {{nodes[57].y}}px; width: {{nodes[57].w}}px; height: {{nodes[57].h}}px;"></image>
+    <image src="{{nodes[58].src}}" style="object-fit: contain; left: {{nodes[58].x}}px; top: {{nodes[58].y}}px; width: {{nodes[58].w}}px; height: {{nodes[58].h}}px;"></image>
+    <image src="{{nodes[59].src}}" style="object-fit: contain; left: {{nodes[59].x}}px; top: {{nodes[59].y}}px; width: {{nodes[59].w}}px; height: {{nodes[59].h}}px;"></image>
+    <image src="{{nodes[60].src}}" style="object-fit: contain; left: {{nodes[60].x}}px; top: {{nodes[60].y}}px; width: {{nodes[60].w}}px; height: {{nodes[60].h}}px;"></image>
+    <image src="{{nodes[61].src}}" style="object-fit: contain; left: {{nodes[61].x}}px; top: {{nodes[61].y}}px; width: {{nodes[61].w}}px; height: {{nodes[61].h}}px;"></image>
+    <image src="{{nodes[62].src}}" style="object-fit: contain; left: {{nodes[62].x}}px; top: {{nodes[62].y}}px; width: {{nodes[62].w}}px; height: {{nodes[62].h}}px;"></image>
+    <image src="{{nodes[63].src}}" style="object-fit: contain; left: {{nodes[63].x}}px; top: {{nodes[63].y}}px; width: {{nodes[63].w}}px; height: {{nodes[63].h}}px;"></image>
+    <!-- display-slots:end -->
+    <text class="loading" if="{{!ready}}">加载中…</text>
+    <input class="touch" type="button" value="" style="height: {{screenHeight}}px;" @click="onTap" @swipe="onSwipe"></input>
+    <input class="exit" type="button" value="退出" show="{{detail}}" @click="exitApp"></input>
+  </stack>
+</template>
+<script>
+import interconnect from '@system.interconnect';
+import storage from '@system.storage';
+import device from '@system.device';
+import app from '@system.app';
+import brightness from '@system.brightness';
+const protocol = require('../../common/protocol');
+const display = require('../../common/display');
+const keepAwake = require('../../common/keep-awake');
+function ignoreEvent() {}
+export default {
+  private: { screenHeight: 440, nodes: display.slots([]), ready: false, detail: false },
+  onInit() {
+    this._state = protocol.initial(); this._alive = true; this._visible = false;
+    this._quotaHold = keepAwake.create(brightness);this._quotaHoldTimer=null;
+    this._lastRequest = -3000; this._lastSwipe = -1000; this._syncUntil = 0;
+    try { device.getInfo({success: info => {
+      if(this._alive && info.screenWidth > 0 && info.screenHeight > 0){
+        this.screenHeight = Math.floor(192 * info.screenHeight / info.screenWidth);
+        this.paint();
+      }
+    },fail:ignoreEvent}); } catch (_) {}
+    this._startup = setTimeout(() => { if(this._alive && !this.ready)this.exitApp(); },4000);
+  },
+  onReady() {
+    this.ready = true; this.cancelTimer('_startup'); this.paint();
+    // Let the native view draw before invoking the phone bridge.
+    this._setup = setTimeout(() => { if(this._alive && this._visible)this.connectPhone(); },200);
+    this.queueScreen();
+  },
+  queueScreen() {
+    if(!this._alive || !this._visible || !this.ready || this._quotaHoldTimer!==null)return;
+    this._quotaHoldTimer=setTimeout(()=>{
+      this._quotaHoldTimer=null;
+      if(this._alive && this._visible && this.ready)this._quotaHold.enable();
+    },750);
+  },
+  releaseScreen() { this.cancelTimer('_quotaHoldTimer');if(this._quotaHold)this._quotaHold.release(); },
+  connectPhone() {
+    if(this._conn)return;
+    try { storage.get({key:'quota_v1',success:raw=>{
+      if(!this._alive || this._state.packet || !raw)return;
+      try { this._state.packet=protocol.parse(raw); this.paint(); }catch(_){}
+    },fail:ignoreEvent}); } catch (_) {}
+    try {
+      this._conn=interconnect.instance();
+      this._conn.onopen=()=>{if(this._alive){this._state.connected=true;this.paint();this.requestSnapshot(false);}};
+      this._conn.onclose=()=>{if(this._alive){this._state.connected=false;this.paint();}};
+      this._conn.onerror=this._conn.onclose;
+      this._conn.onmessage=event=>{
+        if(!this._alive)return;
+        try {
+          const raw=typeof event.data==='string'?event.data:JSON.stringify(event.data);
+          const result=protocol.receive(this._state,raw,Math.floor(Date.now()/1000));
+          if(result.ack)this._conn.send({data:result.ack,fail:ignoreEvent});
+          if(result.accepted){
+            this._state.connected=true;this._syncUntil=0;
+            storage.set({key:'quota_v1',value:JSON.stringify(this._state.packet),fail:ignoreEvent});
+            this.paint();
+          }
+        }catch(_){}
+      };
+      this._conn.getReadyState({success:value=>{
+        if(!this._alive)return;
+        this._state.connected=value.status===1;this.paint();
+        if(this._state.connected)this.requestSnapshot(false);
+      },fail:ignoreEvent});
+    } catch (_) { this._state.connected=false;this.paint(); }
+  },
+  cancelTimer(name) { if(this[name]!==undefined && this[name]!==null)clearTimeout(this[name]);this[name]=null; },
+  stopClock() { if(this._timer!==undefined && this._timer!==null)clearInterval(this._timer);this._timer=null; },
+  onShow() {
+    this._visible=true;this.stopClock();this.paint();
+    this._timer=setInterval(()=>this.paint(),5000);
+    if(this.ready){this.connectPhone();this.requestSnapshot(false);this.queueScreen();}
+  },
+  onHide() {
+    this._visible=false;this.stopClock();this.cancelTimer('_setup');
+    this.releaseScreen();
+  },
+  onDestroy() {
+    this._alive=false;this._visible=false;this.stopClock();
+    this.cancelTimer('_startup');this.cancelTimer('_setup');
+    this.releaseScreen();
+    if(this._conn){this._conn.onmessage=ignoreEvent;this._conn.onopen=ignoreEvent;this._conn.onclose=ignoreEvent;this._conn.onerror=ignoreEvent;}
+  },
+  onBackPress() { this.releaseScreen();return false; },
+  exitApp() {
+    this._alive=false;this._visible=false;this.stopClock();
+    this.cancelTimer('_startup');this.cancelTimer('_setup');
+    this.releaseScreen();
+    try{app.terminate();}catch(_){}
+  },
+  paint() {
+    if(!this._alive || !this._state || !this.ready)return;
+    const view=protocol.view(this._state,Math.floor(Date.now()/1000));
+    const state=Date.now()<this._syncUntil?'SYNC':!this._state.connected?'OFFLINE':view.stale?'STALE':'';
+    const nodes=display.slots(display.render(view,this._state.packet,this.detail,this.screenHeight,state));
+    const key=JSON.stringify(nodes);
+    if(key!==this._drawn){this._drawn=key;this.nodes=nodes;}
+  },
+  onTap() {
+    if(!this.detail && Date.now()-this._lastSwipe>500)this.requestSnapshot(true);
+  },
+  onSwipe(event) {
+    this._lastSwipe=Date.now();
+    if(event && event.direction==='right'){this.exitApp();return;}
+    if(event && (event.direction==='up'||event.direction==='down')){this.detail=!this.detail;this.paint();}
+  },
+  requestSnapshot(force) {
+    if(!this._conn || !this._visible || Date.now()-this._lastRequest<3000)return;
+    this._lastRequest=Date.now();
+    try { this._conn.send({data:{v:1,type:'quota.request',refreshSource:!!force},success:()=>{
+      if(this._alive && force){this._syncUntil=Date.now()+8000;this.paint();}
+    },fail:()=>{if(this._alive){this._state.connected=false;this.paint();}}}); }catch(_){}
+  }
+};
+</script>
+<style>
+.screen { width: 192px; background-color: #000000; }
+.touch { left: 0px; top: 0px; width: 192px; background-color: #000000; color: #000000; opacity: 0.01; border-radius: 0px; }
+.exit { left: 65px; top: 6px; width: 62px; height: 24px; color: #ffffff; background-color: #203039; border-radius: 12px; font-size: 13px; }
+.loading { top: 160px; left: 12px; width: 168px; height: 40px; color: #ffffff; font-size: 14px; text-align: center; }
+</style>

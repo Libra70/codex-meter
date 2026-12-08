@@ -1,0 +1,9 @@
+{
+  "package": "local.codexmeter", "name": "额度", "versionName": "0.4.3", "versionCode": 4003,
+  "minPlatformVersion": 1200, "minAPILevel": 1,
+  "icon": "/common/icon.png", "deviceTypeList": ["watch"],
+  "features": [{"name":"system.interconnect"},{"name":"system.storage"},{"name":"system.device"},{"name":"system.app"},{"name":"system.brightness"}],
+  "config": {"logLevel":"error","designWidth":192},
+  "router": {"entry":"pages/index","pages":{"pages/index":{"component":"index"}}},
+  "display": {"backgroundColor":"#000000"}
+}

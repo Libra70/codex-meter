@@ -1,0 +1,6 @@
+<Project>
+  <!-- Shared release version for Windows, Android, the band and distribution packages. -->
+  <PropertyGroup>
+    <Version>0.4.3</Version>
+  </PropertyGroup>
+</Project>
