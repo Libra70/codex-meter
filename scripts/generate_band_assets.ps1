@@ -81,13 +81,13 @@ $profiles=@(
  @{name='grey';size=16;color=[int]0xFFAEB4B9},
  @{name='detail';size=32;color=[int]0xFFFFFFFF},
  @{name='compact';size=24;color=[int]0xFFFFFFFF})
-$metrics=@{}
+$metrics=[ordered]@{}
 foreach($p in $profiles) {
  $widths=[Collections.Generic.Dictionary[string,int]]::new([StringComparer]::Ordinal)
  foreach($c in '0123456789.%/:—-* ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz?'.ToCharArray()) {
   $widths[[string]$c]=[BandAssets]::Glyph($out,$p.name,$c,$p.size,$p.color)
  }
- $metrics[$p.name]=@{height=$p.size+10;widths=$widths}
+ $metrics[$p.name]=[ordered]@{height=$p.size+10;widths=$widths}
 }
 $json=$metrics|ConvertTo-Json -Depth 5 -Compress
 [IO.File]::WriteAllText((Join-Path $root 'wearable\vela\src\common\glyphs.js'),('module.exports = '+$json+';'),[Text.UTF8Encoding]::new($false))

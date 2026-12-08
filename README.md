@@ -2,15 +2,17 @@
 
 额度是一款 Codex 用量查看工具。Windows 桌面悬浮窗显示五小时和每周剩余额度及重置时间，还可以同步到安卓 App、桌面小组件和兼容的小米手环。当前源码版本见 [版本配置](Directory.Build.props)。
 
+> **手环界面按我自用的小米手环 11 NFC 设计。** 弧线、文字和间距根据这块屏幕的轮廓、比例与固定像素坐标绘制。其他手环即使能安装 RPK，也可能因屏幕形状、比例或分辨率不同而出现错位、变形或裁切。
+
 ## 下载 v0.4.3 预览版
 
 | 平台 | 下载 | 使用条件 |
 | --- | --- | --- |
 | Windows | [便携 ZIP](https://github.com/Libra70/codex-meter/releases/download/v0.4.3/CodexMeter-Windows-x64-v0.4.3.zip) | Windows 10 / 11 x64，已登录 Codex |
 | 安卓 | [APK](https://github.com/Libra70/codex-meter/releases/download/v0.4.3/CodexMeter-Android-v0.4.3.apk) | Android 8.0 或更新版本，通过电脑同步 |
-| 小米手环 | [RPK](https://github.com/Libra70/codex-meter/releases/download/v0.4.3/CodexMeter-Band-v0.4.3.rpk) | 支持 Vela RPK 和 interconnect，搭配同一发布的安卓 APK |
+| 小米手环 | [RPK](https://github.com/Libra70/codex-meter/releases/download/v0.4.3/CodexMeter-Band-v0.4.3.rpk) | 以小米手环 11 NFC 为适配目标，搭配同一发布的安卓 APK |
 
-校验值和更新说明见 [GitHub Release](https://github.com/Libra70/codex-meter/releases/tag/v0.4.3)。v0.4.2 已在手环 11 NFC 上验证同步和显示，v0.4.3 新增界面和前台常亮仍待真机验证。详见 [v0.4.3 更新说明](docs/band/v0.4.3更新说明.md)。
+v0.4.2 已在小米手环 11 NFC 上验证同步和显示，v0.4.3 新增界面和前台常亮仍待真机验证。详见 [GitHub Release 与校验文件](https://github.com/Libra70/codex-meter/releases/tag/v0.4.3) 和 [v0.4.3 更新说明](docs/band/v0.4.3更新说明.md)。
 
 ## 直接使用
 
@@ -65,7 +67,7 @@ Windows 便携 ZIP 包含程序、使用说明和校验文件。
 
 APK 与 RPK 使用同一包名、同一证书；手环接收额度、重置时间、来源时间以及详情页所需的 WorkBuddy 和重置卡数据。手机收到对应 ACK 才报告送达，断线、旧数据、未知值、重传和乱序均有处理。没有电脑到手环的直接 BLE 写入或自动更改绑定。
 
-详见 [手环使用说明](docs/band/使用说明.md)、[调研结论](docs/band/RESEARCH.md)、[同步设计](docs/band/DESIGN.md)、[三轮审查记录](docs/band/REVIEW.md)。协议和签名已检查；当前横屏弧线界面、真实蓝牙和锁屏后台仍待真机验收。
+手环安装、通知转发和故障排查见 [手环使用说明](docs/band/使用说明.md)。协议与签名验证、消息格式和同步流程见 [同步设计](docs/band/DESIGN.md)。
 
 ## 刷新频率
 
@@ -113,10 +115,10 @@ src/Quota.Core          Codex 只读 RPC 与数据模型
 src/Quota.Desktop       WPF 悬浮窗、托盘、设置、TLS 同步
 android/java            原生安卓 App、两种小组件、后台任务
 android/res             安卓界面资源与小组件布局
-wearable/vela            小米手环 Vela 扩展
-tests/Quota.Tests       数据边界与真实接口检查
-scripts/                工具准备、构建、Windows 验证
-docs/                   调研与界面预览
+wearable/vela           小米手环 Vela 扩展
+tests/                  Windows、安卓和手环测试
+scripts/                工具准备、构建、测试和打包
+docs/                   安装说明、同步设计和第三方组件来源
 ```
 
 Windows 使用 .NET SDK 9：
@@ -153,7 +155,7 @@ python scripts/test_band.py
 python scripts/package_band.py
 ```
 
-`build_band.py` 复用同一个密钥生成两端产物。首次执行前需先准备安卓工具；Python 还需 cryptography 与 Pillow，Node 需能运行 npm。手环构建工具使用锁定版本的 `aiot-toolkit`。
+`build_band.py` 复用同一个密钥生成两端产物。首次执行前需先准备安卓工具，Python 需安装 `cryptography`，Node 需能运行 npm。手环构建工具使用锁定版本的 `aiot-toolkit`，弧线图片与字形资源在构建时自动生成。
 
 WorkBuddy 已完成真实只读接入，详见 `docs/WorkBuddy可行性.md`。
 

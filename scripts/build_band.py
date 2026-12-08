@@ -19,7 +19,6 @@ def main():
     sys.stdout.reconfigure(encoding='utf-8')
     version,_=validate()
     subprocess.run([sys.executable,str(ROOT/'scripts/generate_band_view.py')],cwd=ROOT,check=True)
-    subprocess.run(['powershell','-NoProfile','-ExecutionPolicy','Bypass','-File',str(ROOT/'scripts/generate_band_assets.ps1')],cwd=ROOT,check=True)
     from prepare_xiaomi import main as prepare
     prepare()
     subprocess.run([sys.executable,str(ROOT/'scripts/build_android.py')],cwd=ROOT,check=True)

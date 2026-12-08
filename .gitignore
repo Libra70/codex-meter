@@ -5,6 +5,13 @@ android/build/
 .keys/
 /dist/
 /docs/desktop-*.png
+/docs/band/PLAN.md
+/docs/band/RESEARCH.md
+/docs/band/REVIEW.md
+/docs/band/design/
+/docs/band/simulator-*-demo.png
+/docs/band/真机测试记录.md
+/docs/band/黑屏修复记录.md
 *.user
 *.pfx
 *.keystore
@@ -19,5 +26,7 @@ research/
 wearable/vela/build/
 wearable/vela/dist/
 wearable/vela/sign/
+/wearable/vela/src/common/display/
+/wearable/vela/src/common/glyphs.js
 wearable/.temp_vela/
 **/__pycache__/

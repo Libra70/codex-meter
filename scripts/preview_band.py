@@ -47,7 +47,8 @@ def main():
     if variant=='minimal':content='<template><div style="width:192px;height:100%;background-color:#18334c;justify-content:center;align-items:center;"><text style="color:#ffffff;font-size:32px;">SIM DEMO</text></div></template><script>export default {};</script>'
     if variant=='touch':content='<template><div style="width:192px;height:100%;background-color:#18334c;flex-direction:column;justify-content:center;align-items:center;" @swipe="hit"><text style="color:#ffffff;font-size:24px;">SIM DEMO {{count}}</text><input type="button" value="Tap" @click="hit" style="width:160px;height:80px;" /></div></template><script>export default {private:{count:0},hit(){this.count++;}};</script>'
     page.write_text(content,encoding='utf-8')
-    result=subprocess.run(['npm.cmd','run','release'],cwd=project,capture_output=True,encoding='utf-8',errors='replace')
+    # The preview uses the assets copied from the already-built band source.
+    result=subprocess.run(['npm.cmd','--ignore-scripts','run','release'],cwd=project,capture_output=True,encoding='utf-8',errors='replace')
     target=project/'dist'/(manifest['package']+'.release.'+manifest['versionName']+'.rpk')
     if result.returncode or 'build error' in result.stdout or not target.exists():print(result.stdout);raise RuntimeError('Preview build failed')
     print(str(target))
